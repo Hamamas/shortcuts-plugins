@@ -1,0 +1,35 @@
+[
+ {
+  "name": "WhatsApp",
+  "link": "https://github.com/Hamamas/shortcuts-plugin-whatsapp",
+  "about": "Baileys: your WhatsApp in the background. Messages, photos, groups, channels, calls and more",
+  "icon": "chat",
+  "color": 3
+ },
+ {
+  "name": "Telegram Bot",
+  "link": "https://github.com/Hamamas/shortcuts-plugin-telegram",
+  "about": "Your own bot: messages start automations, and shortcuts answer",
+  "icon": "robot",
+  "color": 1
+ },
+ {
+  "name": "News Feed",
+  "link": "https://github.com/Hamamas/shortcuts-plugin-news-feed",
+  "about": "The newest headlines of any site with a feed",
+  "icon": "news",
+  "color": 0
+ },
+ {
+  "name": "Read Web Page",
+  "link": "https://github.com/Hamamas/shortcuts-plugin-read-web-page",
+  "about": "Takes titles, prices or links out of a page",
+  "icon": "web",
+  "color": 5
+ },
+ {
+  "name": "Phone Example",
+  "link": "https://github.com/Hamamas/shortcuts-plugin-example",
+  "about": "Shows how a script reads variables and runs actions"
+ }
+]
